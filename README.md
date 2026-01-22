@@ -31,18 +31,6 @@ I like code that is clear, predictable, and easy to maintain.
 
 ---
 
-### 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SBrendan&show_icons=true&theme=transparent&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SBrendan&theme=transparent&hide_border=true" />
-</p>
-
----
-
 ### 🧩 Languages
 
 <p align="center">
